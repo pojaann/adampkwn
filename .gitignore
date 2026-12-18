@@ -1,0 +1,21 @@
+# Dependensi (jangan di-push karena ukurannya besar)
+node_modules/
+
+# Hasil build produksi
+dist/
+dist-ssr/
+
+# File log
+*.log
+npm-debug.log*
+
+# File environment / rahasia
+.env
+.env.local
+.env.*.local
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
