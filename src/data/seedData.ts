@@ -642,7 +642,7 @@ export const INITIAL_CHATS: Record<string, ChatMessage[]> = {
       stallId: 'stall-2',
       sender: 'seller',
       senderName: 'Raka (Kopi Kenangan Kampus)',
-      text: 'Hai kak! Kopi susu gula aren siap diantar ke Selasar Perpustakaan sesuai jadwal PO ya.',
+      text: 'Hai kak! Kopi susu gula aren siap diambil sesuai jadwal PO ya.',
       timestamp: new Date(now - 5400000).toISOString(),
     },
   ],
@@ -654,7 +654,7 @@ export const INITIAL_NOTIFICATIONS: AppNotification[] = [
     targetRole: 'buyer',
     title: 'Pesanan Siap Diambil!',
     message:
-      'PO #PO-2612-001 dari Ayam Geprek Mas Budi sudah siap di Gerbang Belakang Fakultas Teknik. PIN: YHD-4821.',
+      'PO #PO-2612-001 dari Ayam Geprek Mas Budi sudah siap di Pintu Doraemon. PIN: YHD-4821.',
     createdAt: new Date(now - 900000).toISOString(),
     read: false,
     linkTo: '/pesanan',
