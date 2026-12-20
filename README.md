@@ -51,7 +51,7 @@
 
 1. **Clone repositori:**
    ```bash
-   git clone [https://github.com/rimuu0/yahuud-prototype.git](https://github.com/rimuu0/yahuud-prototype.git)
+   git clone https://github.com/rimuu00/yahuud-prototype.git
    cd yahuud-prototype
    ```
 
@@ -66,7 +66,7 @@
    ```
 
 4. **Buka di browser:**
-   Akses alamat lokal yang tampil di terminal (umumnya `http://localhost:5173` untuk Vite atau `http://localhost:3000` untuk Next.js).
+   Akses alamat lokal yang tampil di terminal.
 
 > **Catatan Uji Coba:** Gunakan menu profil atau *sidebar* untuk berpindah antara **Mode Pembeli** dan **Mode Penjual** guna menguji perubahan status pesanan, pencatatan buku kas, serta aktivasi *billing* iklan secara langsung.
 
