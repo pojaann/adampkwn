@@ -41,7 +41,8 @@
 
 ## 🛠️ Teknologi & Arsitektur
 
-- **Antarmuka:** React / TypeScript & Tailwind CSS *(sesuaikan dengan `package.json` jika menggunakan Next.js atau Vite)*
+- **Antarmuka:** React / TypeScript & Tailwind CSS 
+- **Local Server:** Vite 
 - **Ikon:** Lucide React
 - **Penyimpanan Prototipe:** State sisi klien (`localStorage` + data awal simulasi pada `seedData.ts`) sehingga seluruh alur bisa diuji tanpa memerlukan API key eksternal.
 
@@ -78,11 +79,11 @@ Proyek ini dikembangkan secara kolaboratif oleh kelompok beranggotakan **5 orang
 
 | No | Nama Lengkap | NIM | Peran / Kontribusi | GitHub |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | *(Isi Nama Anggota 1)* | *(Isi NIM)* | Ketua Kelompok & Arsitektur Proyek / State Management | [@rimuu0](https://github.com/rimuu0) |
-| 2 | *(Isi Nama Anggota 2)* | *(Isi NIM)* | UI/UX & Layout Responsif (Desktop Sidebar / Mobile Drawer) | [@username2](https://github.com/username2) |
-| 3 | *(Isi Nama Anggota 3)* | *(Isi NIM)* | Modul Pembeli (Pencarian, Filter, Rekomendasi, Leaderboard & Best Seller) | [@username3](https://github.com/username3) |
-| 4 | *(Isi Nama Anggota 4)* | *(Isi NIM)* | Modul Penjual (Profil, Lapak, Progress Pesanan & Hubungi Penjual) | [@username4](https://github.com/username4) |
-| 5 | *(Isi Nama Anggota 5)* | *(Isi NIM)* | Modul Transaksi (Input Payment, Pencatatan Transaksi, Billing Iklan) & QA | [@username5](https://github.com/username5) |
+| 1 | Muhammad Salim Ubaid | 1261420031 | Ketua Kelompok & Arsitektur Proyek / State Management | [@rimuu0](https://github.com/rimuu0) |
+| 2 | 2.	Muhammad Daffa Al Hafiz  | 1261420042 | UI/UX & Layout Responsif (Desktop Sidebar / Mobile Drawer) | [@username2](https://github.com/username2) |
+| 3 | 3.	Adam Athallah Chairi  | 1261420038 | Penguji dan Pengolah Hasil Laporan| [@username3](https://github.com/username3) |
+| 4 | 4.	Shaiedihan Kaffi Purdyansyah | 1261420034 | Peneliti Lapangan | [@username4](https://github.com/username4) |
+| 5 | 5.	Zhandos Ulanovich Ulanov  | 1261420156 | Dokumentasi | [@username5](https://github.com/username5) |
 
 ---
 
@@ -92,4 +93,4 @@ Prototipe ini dibuat sebagai proyek kelompok pada **Program Studi Teknik Informa
 
 ## 📝 Lisensi
 
-Dikembangkan untuk keperluan pendidikan dan demonstrasi prototipe. Silakan sesuaikan lisensi proyek (misalnya MIT License) jika repositori dibuka untuk publik.
+Dikembangkan untuk keperluan pendidikan dan demonstrasi prototipe.
